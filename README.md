@@ -24,9 +24,9 @@ Westlake University · 西湖大学
 
 ### 深海 · Deep Sea
 
-用 Python 和 OpenGL 制作的三维动画工程。这里可以看无声画面，或下载星鲸、水母和夜班电车等 GLB 模型。
+用 Python 和 OpenGL 制作的三维动画工程。收录刘森《深海》的原声动画与歌词字幕版，也可下载星鲸、水母和夜班电车等 GLB 模型。
 
-**[观看无声预览](https://github.com/zwh4ever/deep-sea-mv/blob/main/preview/deep-sea-silent.mp4)** · [成片、原曲和歌词](https://github.com/zwh4ever/deep-sea-mv/releases) · [动画工程与模型](https://github.com/zwh4ever/deep-sea-mv)
+**[原声成片、原曲和歌词](https://github.com/zwh4ever/deep-sea-mv/releases)** · [动画工程与模型](https://github.com/zwh4ever/deep-sea-mv)
 
 ## 其他实验 · Other Experiments
 

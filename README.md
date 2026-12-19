@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="media/starwhale.svg" width="100%" alt="Wenhao Zhao · Westlake University · 星鲸游过云谷的夜空">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/starwhale-still.webp">
+    <img src="media/starwhale.svg" width="100%" alt="Wenhao Zhao · Westlake University · 星鲸游过云谷的夜空">
+  </picture>
 </p>
 
 <h3 align="center">你好，我是 Wenhao 👋</h3>
@@ -14,7 +17,7 @@
   <a href="https://zwh4ever.github.io/yungu-arcade/"><picture><source media="(max-width: 700px)" srcset="media/arcade-small.webp"><img width="49%" src="media/arcade.webp" alt="云谷游戏厅 · 玩云谷竞速、云谷飞邮和云谷年华"></picture></a>
   <br>
   <a href="https://github.com/zwh4ever/deep-sea-mv/releases/latest"><picture><source media="(max-width: 700px)" srcset="media/sea-small.webp"><img width="49%" src="media/sea.webp" alt="深海 · 下载刘森《深海》三维动画、原曲和歌词"></picture></a>
-  <a href="https://zwh4ever.github.io/matcha-turntable/"><picture><source media="(max-width: 700px)" srcset="media/matcha-small.webp"><img width="49%" src="media/matcha.webp" alt="抹茶转盘 · 转一杯今天的饮料"></picture></a>
+  <a href="https://zwh4ever.github.io/matcha-turntable/"><picture><source media="(max-width: 700px)" srcset="media/matcha-small.webp?v=2"><img width="49%" src="media/matcha.webp" alt="抹茶转盘 · 转一杯今天的饮料"></picture></a>
 </p>
 
 <details>

@@ -1,41 +1,32 @@
-# Wenhao Zhao
+<p align="center">
+  <img src="media/starwhale.svg" width="100%" alt="Wenhao Zhao · Westlake University · 星鲸游过云谷的夜空">
+</p>
 
-Westlake University · 西湖大学
+<h3 align="center">你好，我是 Wenhao 👋</h3>
 
-我做与校园、互动网页和三维影像有关的项目。
+<p align="center">
+  我把西湖大学云谷校区搬进了浏览器。你可以沿水环散步，也能在连廊漂移。<br>
+  我用代码让星鲸陪夜班电车穿过深海。
+</p>
 
-## 校园作品 · Campus Projects
+<p align="center">
+  <a href="https://zwh4ever.github.io/yungu-campus/Explore.html"><picture><source media="(max-width: 700px)" srcset="media/campus-small.webp"><img width="49%" src="media/campus.webp" alt="云谷一日 · 进入 6.1 公里的三维校园漫游"></picture></a>
+  <a href="https://zwh4ever.github.io/yungu-arcade/"><picture><source media="(max-width: 700px)" srcset="media/arcade-small.webp"><img width="49%" src="media/arcade.webp" alt="云谷游戏厅 · 玩云谷竞速、云谷飞邮和云谷年华"></picture></a>
+  <br>
+  <a href="https://github.com/zwh4ever/deep-sea-mv/releases/latest"><picture><source media="(max-width: 700px)" srcset="media/sea-small.webp"><img width="49%" src="media/sea.webp" alt="深海 · 下载刘森《深海》三维动画、原曲和歌词"></picture></a>
+  <a href="https://zwh4ever.github.io/matcha-turntable/"><picture><source media="(max-width: 700px)" srcset="media/matcha-small.webp"><img width="49%" src="media/matcha.webp" alt="抹茶转盘 · 转一杯今天的饮料"></picture></a>
+</p>
 
-### 云谷一日 · Yungu Campus
+<details>
+<summary><b>作品幕后 · 源码、模型与更多入口</b></summary>
 
-[![夜幕下的学术会堂与学术环](https://raw.githubusercontent.com/zwh4ever/yungu-campus/main/views/13.jpg)](https://zwh4ever.github.io/yungu-campus/)
+- **云谷一日** · 用 Blender 和 WebGL 2 重建云谷校区。试试在地图上选「学术会堂」，按 <kbd>5</kbd> 切到夜景，再按 <kbd>P</kbd> 环视夜景。<br>
+  [昼夜画册](https://zwh4ever.github.io/yungu-campus/) · [源码](https://github.com/zwh4ever/yungu-campus) · [工程与影片](https://github.com/zwh4ever/yungu-campus/releases)
+- **云谷游戏厅** · 在同一座校园里，跑一圈赛道，送一封信，或从本科玩到博士。<br>
+  [云谷竞速](https://zwh4ever.github.io/yungu-arcade/race/) · [云谷飞邮](https://zwh4ever.github.io/yungu-arcade/mail/) · [云谷年华](https://zwh4ever.github.io/yungu-arcade/life/) · [源码](https://github.com/zwh4ever/yungu-arcade)
+- **深海** · 用 Python 和 OpenGL 做了 50 个镜头。主页上方的星鲸，灵感就来自这部动画。<br>
+  [24 秒无声预览](https://github.com/zwh4ever/deep-sea-mv/blob/main/preview/deep-sea-silent.mp4) · [动画工程与模型](https://github.com/zwh4ever/deep-sea-mv) · [成片、原曲与歌词](https://github.com/zwh4ever/deep-sea-mv/releases)
+- **抹茶转盘** · 用 JavaScript 做的小转盘，专治点单时的选择困难。<br>
+  [源码](https://github.com/zwh4ever/matcha-turntable)
 
-用 Blender 和 WebGL 2 重建西湖大学云谷校区。从南门沿 6.1 公里路线穿过书院、会堂和水环，随时切换光照与天气，或停下来观看 360° 全景。
-
-**[进入三维漫游](https://zwh4ever.github.io/yungu-campus/Explore.html)** · [昼夜画册](https://zwh4ever.github.io/yungu-campus/) · [源码](https://github.com/zwh4ever/yungu-campus) · [工程与影片下载](https://github.com/zwh4ever/yungu-campus/releases)
-
-### 云谷游戏厅 · Yungu Arcade
-
-[![云谷游戏厅的云谷竞速场景](https://raw.githubusercontent.com/zwh4ever/yungu-arcade/main/docs/assets/race.jpg)](https://zwh4ever.github.io/yungu-arcade/)
-
-三款以云谷为背景的浏览器游戏：在连廊里漂移竞速，驾驶纸飞机送信，或从本科一路玩到博士。
-
-**[打开游戏厅](https://zwh4ever.github.io/yungu-arcade/)** · [云谷竞速](https://zwh4ever.github.io/yungu-arcade/race/) · [云谷飞邮](https://zwh4ever.github.io/yungu-arcade/mail/) · [云谷年华](https://zwh4ever.github.io/yungu-arcade/life/) · [源码](https://github.com/zwh4ever/yungu-arcade)
-
-## 三维影像 · 3D Animation
-
-### 深海 · Deep Sea
-
-[![深海动画海报](https://raw.githubusercontent.com/zwh4ever/deep-sea-mv/main/preview/poster.jpg)](https://github.com/zwh4ever/deep-sea-mv/releases)
-
-用 Python 和 OpenGL 制作的三维动画工程。收录刘森《深海》的原声动画与歌词字幕版，也可下载星鲸、水母和夜班电车等 GLB 模型。
-
-**[原声成片、原曲和歌词](https://github.com/zwh4ever/deep-sea-mv/releases)** · [动画工程与模型](https://github.com/zwh4ever/deep-sea-mv)
-
-## 其他实验 · Other Experiments
-
-### 抹茶转盘 · Matcha Turntable
-
-[![抹茶转盘的实机界面](media/matcha-turntable.png)](https://github.com/zwh4ever/matcha-turntable)
-
-[项目源码](https://github.com/zwh4ever/matcha-turntable) · JavaScript
+</details>
